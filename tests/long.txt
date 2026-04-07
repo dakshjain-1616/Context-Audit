@@ -1,0 +1,47 @@
+# Important Content Section
+
+This is the main content that should be analyzed carefully.
+It contains important information that the model needs to focus on.
+The key points are here and should receive high attention scores.
+
+# Filler Section 1
+
+Lorem ipsum dolor sit amet consectetur adipiscing elit.
+Repeated filler text that should be marked as dead context.
+This content is not important and can be trimmed.
+Lorem ipsum dolor sit amet consectetur adipiscing elit.
+Repeated filler text that should be marked as dead context.
+This content is not important and can be trimmed.
+
+# Filler Section 2
+
+More filler content here that adds no value.
+Lorem ipsum dolor sit amet consectetur adipiscing elit.
+This section should be detected as dead zone.
+Repeated text patterns for testing dead context detection.
+Lorem ipsum dolor sit amet consectetur adipiscing elit.
+More filler content here that adds no value.
+
+# Filler Section 3
+
+Additional filler to ensure 80% dead context ratio.
+Lorem ipsum dolor sit amet consectetur adipiscing elit.
+This text is intentionally redundant and should be trimmed.
+Repeated patterns help test the attention proxy simulation.
+Lorem ipsum dolor sit amet consectetur adipiscing elit.
+Additional filler to ensure 80% dead context ratio.
+
+# Filler Section 4
+
+Even more filler content for thorough testing.
+Lorem ipsum dolor sit amet consectetur adipiscing elit.
+This demonstrates dead zone detection capabilities.
+The tool should identify these sections as low attention.
+Lorem ipsum dolor sit amet consectetur adipiscing elit.
+Even more filler content for thorough testing.
+
+# Conclusion
+
+This final section contains important summary information.
+It should be marked as active and utilized by the model.
+The tool should recognize this as valuable content.
